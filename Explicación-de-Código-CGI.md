@@ -31,3 +31,11 @@ Si el usuario ha introducido su nombre en el formulario, se captura con `form.ge
 `""")`  
 
 Por ultimo se imprime un bloque HTML con un encabezado h1, un mensaje de bienvenida y un formulario. El formulario permite al usuario introducir su nombre y enviarlo a hello.py mediante el método GET.
+
+# Evidencia 1.
+![WhatsApp Image 2025-06-10 at 9 24 49 AM](https://github.com/user-attachments/assets/17bd1953-5351-42da-84f7-4da4bfcb9d47)
+
+
+# Evidencia 2.  
+![WhatsApp Image 2025-06-10 at 9 38 50 AM](https://github.com/user-attachments/assets/39ae3fa3-d269-4e5e-ba09-83c3e9774001)
+
