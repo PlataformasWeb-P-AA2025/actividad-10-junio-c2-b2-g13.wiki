@@ -26,6 +26,8 @@ Paso 3. Ejecutar este comando python db.py para crear la base de datos y luego p
 
 * instance/usuarios.db: Archivo de base de datos SQLite donde se almacenan los nombres.
 
+* db.py: Archivo que al ejecutarlo genera la base de datos en sqllie.
+
 ## Evidencias
 
 ### Evidencia 1
