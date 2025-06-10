@@ -6,7 +6,7 @@ Paso 1. Instalar las dependencias necesarias: pip install flask y pip install fl
 Paso 2. Borrar el archivo instance/usuarios.db  
 Paso 3. Ejecutar este comando python db.py para crear la base de datos y luego python run.py para levantar el proyecto en flask.
 
-## Clases creadas
+## Archivos creadas
 
 ![WhatsApp Image 2025-06-10 at 11 05 22 AM(2)](https://github.com/user-attachments/assets/347f70dd-79c5-4506-804b-3a182a3703a8)
 
