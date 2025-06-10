@@ -1,19 +1,19 @@
-## Paso 1. Importación del módulo `cgi  
+## Parte 1. Importación del módulo cgi  
 
 `import cgi`
 
 Permite manejar datos enviados mediante formularios web.
 
-## Paso 2. Encabezado HTTP  
+## Parte 2. Encabezado HTTP  
 `print("Content-Type: text/html; charset=UTF-8")`  
 `print()`
 
 Informa al navegador que el contenido devuelto es HTML. La línea vacía (print()) es obligatoria para que el servidor interprete correctamente la respuesta.
-## Paso 3. Forms
+## Parte 3. Forms
 `form = cgi.FieldStorage())`   
 Recoge los datos enviados por el usuario.  
 Si el usuario ha introducido su nombre en el formulario, se captura con `form.getvalue('name', 'Invitado')`. Si no se proporciona el parámetro name, se usa "Invitado" como valor predeterminado.  
-## Paso 4.Html  
+## Parte 4.Html  
 
 `print(f"""`  
 `<html>`  
