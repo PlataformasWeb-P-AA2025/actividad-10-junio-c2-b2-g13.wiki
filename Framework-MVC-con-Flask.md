@@ -1,10 +1,10 @@
 # Cambio de CGI a MVC
 
-## Paso a paso de la traducción
+## Paso a paso de la ejecución
 
 Paso 1. Instalar las dependencias necesarias: pip install flask y pip install flask_sqlalchemy  
 Paso 2. Borrar el archivo instance/usuarios.db  
-Paso 3. Ejecutar este comando python run.py para levantar el proyecto en flask.
+Paso 3. Ejecutar este comando python db.py para crear la base de datos y luego python run.py para levantar el proyecto en flask.
 
 ## Clases creadas
 
